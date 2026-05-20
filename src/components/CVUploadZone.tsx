@@ -168,7 +168,7 @@ export default function CVUploadZone({
         <p id="upload-main-instruction" className="text-sm font-bold text-slate-700 dark:text-slate-200 text-center mb-1">
           {t.uploadAreaTitle}
         </p>
-        <p id="upload-sub-instruction" className="text-xs text-slate-500 dark:text-slate-450 text-center max-w-md">
+        <p id="upload-sub-instruction" className="text-xs text-slate-500 dark:text-slate-400 text-center max-w-md">
           {t.uploadAreaSubtitle}
         </p>
       </div>
@@ -201,7 +201,7 @@ export default function CVUploadZone({
               <div
                 id={`file-card-${file.id}`}
                 key={file.id}
-                className="bg-white dark:bg-slate-850 border border-slate-100 dark:border-slate-800 rounded-xl p-4 flex items-center justify-between shadow-sm transition hover:shadow-md"
+                className="bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl p-4 flex items-center justify-between shadow-sm transition hover:shadow-md"
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <div className="p-2.5 bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-400 rounded-lg shrink-0">

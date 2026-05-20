@@ -124,7 +124,7 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
       
       {/* Overview Stats Bar */}
       {totalEvaluated > 0 && (
-        <div id="dashboard-statistics-header" className="grid grid-cols-1 md:grid-cols-3 gap-4 bg-slate-900 text-white rounded-2xl p-6 shadow-sm border border-slate-850 dark:border-slate-800">
+        <div id="dashboard-statistics-header" className="grid grid-cols-1 md:grid-cols-3 gap-4 bg-slate-900 text-white rounded-2xl p-6 shadow-sm border border-slate-800 dark:border-slate-800">
           <div>
             <p className="text-slate-400 text-xs font-semibold uppercase tracking-wider">{t.scoreStats}</p>
             <div className="flex items-baseline gap-2 mt-2">
@@ -164,7 +164,7 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
               <button
                 id="btn-export-csv"
                 onClick={exportToCSV}
-                className="bg-slate-800 hover:bg-slate-705 text-white text-xs font-bold py-2.5 px-4 rounded-xl flex items-center gap-2 border border-slate-700 hover:border-slate-600 transition cursor-pointer flex-1 justify-center bg-slate-800 hover:bg-slate-750"
+                className="bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold py-2.5 px-4 rounded-xl flex items-center gap-2 border border-slate-700 hover:border-slate-600 transition cursor-pointer flex-1 justify-center bg-slate-800 hover:bg-slate-750"
               >
                 <Download className="w-4 h-4 text-indigo-400" />
                 <span>{t.exportCSVBtn}</span>
@@ -186,10 +186,10 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
       {totalEvaluated === 0 ? (
         <div id="empty-results-dashboard-card" className="bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-2xl p-12 text-center max-w-xl mx-auto space-y-4">
           <div className="bg-slate-50 dark:bg-slate-800 p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto">
-            <Clock className="w-8 h-8 text-slate-450 text-slate-400" />
+            <Clock className="w-8 h-8 text-slate-400" />
           </div>
           <h3 className="text-lg font-bold text-slate-800 dark:text-white">{t.emptyStateTitle}</h3>
-          <p className="text-sm text-slate-500 dark:text-slate-405 leading-relaxed">{t.emptyStateDesc}</p>
+          <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">{t.emptyStateDesc}</p>
           {onBackToCriteria && (
             <button
               id="btn-back-to-specs-empty"
@@ -215,7 +215,7 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
                   placeholder={t.searchPlaceholder}
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
-                  className={`w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-705 text-slate-900 dark:text-white rounded-xl text-xs py-2.5 gap-2 outline-none focus:bg-white dark:focus:bg-slate-850 focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-600 transition ${
+                  className={`w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-905 dark:text-white rounded-xl text-xs py-2.5 gap-2 outline-none focus:bg-white dark:focus:bg-slate-800 focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-600 transition ${
                     lang === "ar" ? "pr-3 pl-9 text-right" : "pl-9 pr-3 text-left"
                   }`}
                 />
@@ -253,7 +253,7 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
             {/* Candidate List Scroll */}
             <div id="scrollable-candidate-list" className="space-y-3 max-h-[600px] overflow-y-auto pr-1">
               {filteredCandidates.length === 0 ? (
-                <div className="bg-slate-50 dark:bg-slate-850 p-6 rounded-xl border border-slate-150 dark:border-slate-800 text-center text-xs text-slate-500 dark:text-slate-400">
+                <div className="bg-slate-50 dark:bg-slate-800 p-6 rounded-xl border border-slate-200 dark:border-slate-800 text-center text-xs text-slate-500 dark:text-slate-400">
                   {lang === "ar" ? "لا توجد نتائج مطابقة لمصطلحات البحث والفلترة" : "No candidates match the specified filter."}
                 </div>
               ) : (
@@ -269,7 +269,7 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
                       className={`p-4 border rounded-2xl cursor-pointer transition flex items-center justify-between text-right ${
                         isSelected
                           ? "border-indigo-600 bg-indigo-50/40 dark:bg-indigo-950/20 shadow-xs ring-1 ring-indigo-500"
-                          : "border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-50/50 dark:hover:bg-slate-850 hover:shadow-sm"
+                          : "border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-50/50 dark:hover:bg-slate-800 hover:shadow-sm"
                       } ${lang === "ar" ? "flex-row" : "flex-row-reverse"}`}
                     >
                       <div className="flex items-center gap-3">
@@ -331,7 +331,7 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
 
                 {/* Grid score indicators */}
                 <div className="p-6">
-                  <h4 className="text-xs font-semibold text-slate-450 dark:text-slate-400 uppercase tracking-widest mb-4">
+                  <h4 className="text-xs font-semibold text-slate-400 dark:text-slate-400 uppercase tracking-widest mb-4">
                     {t.candidateScoreCard}
                   </h4>
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
@@ -380,7 +380,7 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
                 {/* Summary block */}
                 <div className="p-6 space-y-2">
                   <h4 className="text-xs font-semibold text-slate-400 dark:text-slate-400 uppercase tracking-widest flex items-center gap-1.5">
-                    <Award className="w-4 h-4 text-indigo-650 text-indigo-500" />
+                    <Award className="w-4 h-4 text-indigo-550 text-indigo-500" />
                     <span>{t.summaryTitle}</span>
                   </h4>
                   <div id="summary-block-text" className="bg-slate-50/70 dark:bg-slate-950/30 p-4 rounded-2xl border border-slate-100 dark:border-slate-800 text-sm text-slate-700 dark:text-slate-200 leading-relaxed font-medium">
@@ -399,7 +399,7 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
                     {activeEval.pros && activeEval.pros.length > 0 ? (
                       <ul id="list-candidate-pros" className="space-y-2.5">
                         {activeEval.pros.map((pro, index) => (
-                          <li key={index} className="text-xs text-slate-650 dark:text-slate-300 flex items-start gap-2 bg-emerald-50/40 dark:bg-emerald-950/10 p-2.5 rounded-xl border border-emerald-100/30 dark:border-emerald-900/10">
+                          <li key={index} className="text-xs text-slate-600 dark:text-slate-300 flex items-start gap-2 bg-emerald-50/40 dark:bg-emerald-950/10 p-2.5 rounded-xl border border-emerald-100/30 dark:border-emerald-900/10">
                             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-1.5 shrink-0"></span>
                             <span>{pro}</span>
                           </li>
@@ -419,7 +419,7 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
                     {activeEval.cons && activeEval.cons.length > 0 ? (
                       <ul id="list-candidate-cons" className="space-y-2.5">
                         {activeEval.cons.map((con, index) => (
-                          <li key={index} className="text-xs text-slate-605 dark:text-slate-300 flex items-start gap-2 bg-rose-50/40 dark:bg-rose-950/10 p-2.5 rounded-xl border border-rose-100/30 dark:border-rose-900/10">
+                          <li key={index} className="text-xs text-slate-600 dark:text-slate-300 flex items-start gap-2 bg-rose-50/40 dark:bg-rose-950/10 p-2.5 rounded-xl border border-rose-100/30 dark:border-rose-900/10">
                             <span className="w-1.5 h-1.5 rounded-full bg-rose-450 mt-1.5 shrink-0 bg-rose-500"></span>
                             <span>{con}</span>
                           </li>
@@ -455,7 +455,7 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
 
                     {/* Missing Skills */}
                     <div>
-                      <h5 className="text-xs font-bold text-amber-700 dark:text-amber-405 uppercase tracking-wider mb-2.5 flex items-center gap-1.5">
+                      <h5 className="text-xs font-bold text-amber-700 dark:text-amber-400 uppercase tracking-wider mb-2.5 flex items-center gap-1.5">
                         <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400" />
                         <span>{t.missingSkillsTitle}</span>
                       </h5>
@@ -478,7 +478,7 @@ export default function EvaluationDashboard({ files, lang, onBackToCriteria }: E
 
               </div>
             ) : (
-              <div className="bg-slate-50 dark:bg-slate-900 border border-slate-150 dark:border-slate-800 rounded-2xl p-8 text-center text-sm text-slate-500 dark:text-slate-400">
+              <div className="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-8 text-center text-sm text-slate-500 dark:text-slate-400">
                 {lang === "ar" ? "حدد مرشحاً من القائمة الجانبية لقراءة التقييم بالكامل" : "Select a candidate from the left list block to see full reports."}
               </div>
             )}

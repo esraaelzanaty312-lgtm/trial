@@ -139,7 +139,7 @@ export default function JobCriteriaForm({ criteria, onChange, lang }: JobCriteri
           <select
             id="select-job-profile"
             onChange={(e) => handleLoadProfileSelect(e.target.value)}
-            className="w-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-705 text-sm rounded-lg py-2 px-3 pr-8 focus:outline-none focus:ring-2 focus:ring-indigo-500/30 focus:border-indigo-605 transition text-slate-900 dark:text-white"
+            className="w-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm rounded-lg py-2 px-3 pr-8 focus:outline-none focus:ring-2 focus:ring-indigo-500/30 focus:border-indigo-600 transition text-slate-900 dark:text-white"
             defaultValue=""
           >
             <option value="" disabled className="dark:bg-slate-800">{t.selectProfile}</option>
@@ -166,7 +166,7 @@ export default function JobCriteriaForm({ criteria, onChange, lang }: JobCriteri
             value={criteria.title}
             onChange={(e) => handleFieldChange("title", e.target.value)}
             placeholder={t.placeholderJobTitle}
-            className="w-full bg-slate-50/50 dark:bg-slate-800/50 border border-slate-202 dark:border-slate-700 text-slate-900 dark:text-white text-sm rounded-lg px-3.5 py-2.5 outline-none focus:bg-white dark:focus:bg-slate-800 focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-600 transition"
+            className="w-full bg-slate-50/50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm rounded-lg px-3.5 py-2.5 outline-none focus:bg-white dark:focus:bg-slate-800 focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-600 transition"
           />
         </div>
 
@@ -182,7 +182,7 @@ export default function JobCriteriaForm({ criteria, onChange, lang }: JobCriteri
             value={criteria.domain}
             onChange={(e) => handleFieldChange("domain", e.target.value)}
             placeholder={t.placeholderDomain}
-            className="w-full bg-slate-50/50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm rounded-lg px-3.5 py-2.5 outline-none focus:bg-white dark:focus:bg-slate-800 focus:ring-2 focus:ring-indigo-505/20 focus:border-indigo-600 transition"
+            className="w-full bg-slate-50/50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm rounded-lg px-3.5 py-2.5 outline-none focus:bg-white dark:focus:bg-slate-800 focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-600 transition"
           />
         </div>
 
@@ -216,7 +216,7 @@ export default function JobCriteriaForm({ criteria, onChange, lang }: JobCriteri
             value={criteria.skills}
             onChange={(e) => handleFieldChange("skills", e.target.value)}
             placeholder={t.placeholderSkills}
-            className="w-full bg-slate-50/50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm rounded-lg px-3.5 py-2.5 outline-none focus:bg-white dark:focus:bg-slate-800 focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-605 transition resize-none"
+            className="w-full bg-slate-50/50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm rounded-lg px-3.5 py-2.5 outline-none focus:bg-white dark:focus:bg-slate-800 focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-600 transition resize-none"
           />
         </div>
 
@@ -271,7 +271,7 @@ export default function JobCriteriaForm({ criteria, onChange, lang }: JobCriteri
             {t.fieldEvalLang}
           </label>
           <div className="flex gap-4">
-            <label className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-305 cursor-pointer">
+            <label className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-300 cursor-pointer">
               <input
                 id="radio-eval-ar"
                 type="radio"
@@ -314,7 +314,7 @@ export default function JobCriteriaForm({ criteria, onChange, lang }: JobCriteri
           <button
             id="btn-save-as-profile"
             type="submit"
-            className="bg-indigo-55 dark:bg-indigo-950/40 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 text-indigo-755 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 p-2 rounded-lg flex items-center justify-center cursor-pointer transition duration-150"
+            className="bg-indigo-50 dark:bg-indigo-950/40 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 p-2 rounded-lg flex items-center justify-center cursor-pointer transition duration-150"
             title={t.saveProfileBtn}
           >
             <Save className="w-5 h-5" />
